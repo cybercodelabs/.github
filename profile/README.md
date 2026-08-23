@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  Software Development · Automation · Cybersecurity · Networking · Telecommunications · Cloud & Infrastructure
+  Software Engineering · Automation · Cybersecurity · Networking · Telecommunications · Cloud & Infrastructure
 </p>
 
 <p align="center">
@@ -84,74 +84,6 @@ Monitoring solutions for infrastructure, networks, servers and critical services
 </td>
 </tr>
 </table>
-
----
-
-## Areas of Expertise
-
-<p align="center">
-
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-0B1220?style=flat-square)
-![Systems Integration](https://img.shields.io/badge/Systems_Integration-0B1220?style=flat-square)
-![Automation](https://img.shields.io/badge/Automation-0B1220?style=flat-square)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0B1220?style=flat-square)
-
-![Networking](https://img.shields.io/badge/Networking-0B1220?style=flat-square)
-![Telecommunications](https://img.shields.io/badge/Telecommunications-0B1220?style=flat-square)
-![Cloud & Infrastructure](https://img.shields.io/badge/Cloud_%26_Infrastructure-0B1220?style=flat-square)
-![Monitoring & Observability](https://img.shields.io/badge/Monitoring_%26_Observability-0B1220?style=flat-square)
-
-</p>
-
----
-
-## Technologies & Platforms
-
-Our stack evolves according to the architecture and operational requirements of each project.
-
-### Development & Data
-
-<p>
-
-![Git](https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0B1220?style=flat-square&logo=redis&logoColor=DC382D)
-
-</p>
-
-### Infrastructure & Operations
-
-<p>
-
-![Linux](https://img.shields.io/badge/Linux-0B1220?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=2496ED)
-![Nginx](https://img.shields.io/badge/Nginx-0B1220?style=flat-square&logo=nginx&logoColor=009639)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0B1220?style=flat-square&logo=cloudflare&logoColor=F38020)
-
-</p>
-
-### Networking & Telecommunications
-
-<p>
-
-![MikroTik](https://img.shields.io/badge/MikroTik-0B1220?style=flat-square)
-![RouterOS](https://img.shields.io/badge/RouterOS-0B1220?style=flat-square)
-![Huawei](https://img.shields.io/badge/Huawei-0B1220?style=flat-square&logo=huawei&logoColor=FF0000)
-![FTTH](https://img.shields.io/badge/FTTH-0B1220?style=flat-square)
-![GPON](https://img.shields.io/badge/GPON-0B1220?style=flat-square)
-![OLT](https://img.shields.io/badge/OLT-0B1220?style=flat-square)
-
-</p>
-
-### Monitoring & Observability
-
-<p>
-
-![Zabbix](https://img.shields.io/badge/Zabbix-0B1220?style=flat-square&logo=zabbix&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-0B1220?style=flat-square&logo=grafana&logoColor=F46800)
-
-</p>
 
 ---
 
