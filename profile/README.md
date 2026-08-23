@@ -91,20 +91,15 @@ Monitoring solutions for infrastructure, networks, servers and critical services
 
 <p align="center">
 
-![Software Engineering](https://img.shields.io/badge/Software_Engineering-0B1220?style=for-the-badge)
-![Backend Development](https://img.shields.io/badge/Backend_Development-0B1220?style=for-the-badge)
-![Frontend Development](https://img.shields.io/badge/Frontend_Development-0B1220?style=for-the-badge)
-![APIs & Integrations](https://img.shields.io/badge/APIs_%26_Integrations-0B1220?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-0B1220?style=flat-square)
+![Systems Integration](https://img.shields.io/badge/Systems_Integration-0B1220?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-0B1220?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0B1220?style=flat-square)
 
-![Automation](https://img.shields.io/badge/Automation-0B1220?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0B1220?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-0B1220?style=for-the-badge)
-![Telecommunications](https://img.shields.io/badge/Telecommunications-0B1220?style=for-the-badge)
-
-![Cloud Infrastructure](https://img.shields.io/badge/Cloud_Infrastructure-0B1220?style=for-the-badge)
-![DevOps](https://img.shields.io/badge/DevOps-0B1220?style=for-the-badge)
-![Monitoring](https://img.shields.io/badge/Monitoring_%26_Observability-0B1220?style=for-the-badge)
-![Systems Integration](https://img.shields.io/badge/Systems_Integration-0B1220?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-0B1220?style=flat-square)
+![Telecommunications](https://img.shields.io/badge/Telecommunications-0B1220?style=flat-square)
+![Cloud & Infrastructure](https://img.shields.io/badge/Cloud_%26_Infrastructure-0B1220?style=flat-square)
+![Monitoring & Observability](https://img.shields.io/badge/Monitoring_%26_Observability-0B1220?style=flat-square)
 
 </p>
 
@@ -118,10 +113,10 @@ Our stack evolves according to the architecture and operational requirements of 
 
 <p>
 
-![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-0B1220?style=for-the-badge&logo=redis&logoColor=DC382D)
+![Git](https://img.shields.io/badge/Git-0B1220?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=flat-square&logo=github&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-0B1220?style=flat-square&logo=redis&logoColor=DC382D)
 
 </p>
 
@@ -129,10 +124,10 @@ Our stack evolves according to the architecture and operational requirements of 
 
 <p>
 
-![Linux](https://img.shields.io/badge/Linux-0B1220?style=for-the-badge&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0B1220?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Nginx](https://img.shields.io/badge/Nginx-0B1220?style=for-the-badge&logo=nginx&logoColor=009639)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-0B1220?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Linux](https://img.shields.io/badge/Linux-0B1220?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=2496ED)
+![Nginx](https://img.shields.io/badge/Nginx-0B1220?style=flat-square&logo=nginx&logoColor=009639)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0B1220?style=flat-square&logo=cloudflare&logoColor=F38020)
 
 </p>
 
@@ -140,12 +135,12 @@ Our stack evolves according to the architecture and operational requirements of 
 
 <p>
 
-![MikroTik](https://img.shields.io/badge/MikroTik-0B1220?style=for-the-badge)
-![RouterOS](https://img.shields.io/badge/RouterOS-0B1220?style=for-the-badge)
-![Huawei](https://img.shields.io/badge/Huawei-0B1220?style=for-the-badge&logo=huawei&logoColor=FF0000)
-![FTTH](https://img.shields.io/badge/FTTH-0B1220?style=for-the-badge)
-![GPON](https://img.shields.io/badge/GPON-0B1220?style=for-the-badge)
-![OLT](https://img.shields.io/badge/OLT-0B1220?style=for-the-badge)
+![MikroTik](https://img.shields.io/badge/MikroTik-0B1220?style=flat-square)
+![RouterOS](https://img.shields.io/badge/RouterOS-0B1220?style=flat-square)
+![Huawei](https://img.shields.io/badge/Huawei-0B1220?style=flat-square&logo=huawei&logoColor=FF0000)
+![FTTH](https://img.shields.io/badge/FTTH-0B1220?style=flat-square)
+![GPON](https://img.shields.io/badge/GPON-0B1220?style=flat-square)
+![OLT](https://img.shields.io/badge/OLT-0B1220?style=flat-square)
 
 </p>
 
@@ -153,23 +148,21 @@ Our stack evolves according to the architecture and operational requirements of 
 
 <p>
 
-![Zabbix](https://img.shields.io/badge/Zabbix-0B1220?style=for-the-badge&logo=zabbix&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-0B1220?style=for-the-badge&logo=grafana&logoColor=F46800)
+![Zabbix](https://img.shields.io/badge/Zabbix-0B1220?style=flat-square&logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-0B1220?style=flat-square&logo=grafana&logoColor=F46800)
 
 </p>
 
-> Technology choices depend on project requirements. A badge indicates experience with the platform or technology and does not imply partnership, certification or endorsement unless explicitly stated.
-
 ---
 
-## Technology & Engineering
+## Engineering Approach
 
 We approach projects from an engineering perspective, selecting architecture and tooling according to security, maintainability, interoperability and operational requirements.
 
-- **Software engineering:** frontend and backend systems, APIs, databases and business applications.
-- **Infrastructure:** Linux environments, containers, reverse proxies, cloud services and deployment workflows.
-- **Networking & telecom:** network infrastructure, FTTH/GPON environments, monitoring and systems integration.
-- **Security & operations:** secure defaults, observability, automation, access control and operational resilience.
+- **Analysis first:** understand business and operational constraints before choosing tools.
+- **Secure by design:** apply secure defaults, least privilege and resilient operations.
+- **Interoperable systems:** integrate platforms and services with clear APIs and boundaries.
+- **Operable delivery:** design for monitoring, automation, deployment and continuous improvement.
 
 <br>
 
