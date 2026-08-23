@@ -7,7 +7,7 @@
 <!-- Brand Isotype -->
 <p align="center">
   <img
-    src="../logo.png"
+    src="../logo-icon.png"
     alt="CyberCode Labs Logo"
     width="140"
     height="140"
@@ -25,16 +25,16 @@
 </p>
 
 <p align="center">
-  <a href="https://cybercodelabs.com.pe/">
+  <a href="https://cybercodelabs.com.pe/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Website-cybercodelabs.com.pe-2563EB?style=flat-square" alt="Website" />
   </a>
-  <a href="https://www.linkedin.com/company/cybercodelabs">
+  <a href="https://www.linkedin.com/company/cybercodelabs" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-CyberCode%20Labs-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:contacto@cybercodelabs.com.pe">
+  <a href="mailto:contacto@cybercodelabs.com.pe" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-Contact%20Us-06B6D4?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://hits.sh/github.com/cybercodelabs/">
+  <a href="https://hits.sh/github.com/cybercodelabs/" target="_blank" rel="noopener noreferrer">
     <img src="https://hits.sh/github.com/cybercodelabs.svg?style=flat-square&label=Profile%20Views&logo=github" alt="Profile Views" />
   </a>
 </p>
@@ -180,23 +180,23 @@ Explore our repositories:
 ## Connect With Us
 
 <p align="center">
-  <a href="https://cybercodelabs.com.pe/">Website</a>
+  <a href="https://cybercodelabs.com.pe/" target="_blank" rel="noopener noreferrer">Website</a>
   &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/company/cybercodelabs">LinkedIn</a>
+  <a href="https://www.linkedin.com/company/cybercodelabs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
   &nbsp;•&nbsp;
-  <a href="https://www.youtube.com/@CybercodeLabs/">YouTube</a>
+  <a href="https://www.youtube.com/@CybercodeLabs/" target="_blank" rel="noopener noreferrer">YouTube</a>
   &nbsp;•&nbsp;
-  <a href="https://www.instagram.com/cybercodelabstech/">Instagram</a>
+  <a href="https://www.instagram.com/cybercodelabstech/" target="_blank" rel="noopener noreferrer">Instagram</a>
   &nbsp;•&nbsp;
-  <a href="https://x.com/cybercodelabs">X</a>
+  <a href="https://x.com/cybercodelabs" target="_blank" rel="noopener noreferrer">X</a>
   &nbsp;•&nbsp;
-  <a href="https://www.facebook.com/CybercodeLabs/">Facebook</a>
+  <a href="https://www.facebook.com/CybercodeLabs/" target="_blank" rel="noopener noreferrer">Facebook</a>
 </p>
 
 <p align="center">
-  📧 <a href="mailto:contacto@cybercodelabs.com.pe">contacto@cybercodelabs.com.pe</a>
+  📧 <a href="mailto:contacto@cybercodelabs.com.pe" target="_blank" rel="noopener noreferrer">contacto@cybercodelabs.com.pe</a>
   <br />
-  🌐 <a href="https://cybercodelabs.com.pe/">cybercodelabs.com.pe</a>
+  🌐 <a href="https://cybercodelabs.com.pe/" target="_blank" rel="noopener noreferrer">cybercodelabs.com.pe</a>
 </p>
 
 ---
