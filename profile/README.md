@@ -7,7 +7,7 @@
 <!-- Brand Isotype -->
 <p align="center">
   <img
-    src="../logo-icon.png"
+    src="../assets/branding/cybercodelabs-icon.png"
     alt="CyberCode Labs Logo"
     width="140"
     height="140"
@@ -142,7 +142,7 @@ Our projects may involve technologies across different areas depending on the re
 
 <p align="center">
   <img
-    src="../banner.png"
+    src="../assets/branding/cybercodelabs-banner.png"
     alt="CyberCode Labs — Connection. Integration. Innovation."
     width="100%"
   />

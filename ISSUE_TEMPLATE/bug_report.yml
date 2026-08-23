@@ -1,0 +1,87 @@
+name: Bug report
+description: Report unexpected behavior in a CyberCode Labs project
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve CyberCode Labs projects.
+        Please search existing issues before opening a new one.
+        For security vulnerabilities, follow [SECURITY.md](https://github.com/cybercodelabs/.github/blob/main/SECURITY.md) instead.
+
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / component
+      description: Which repository or component is affected?
+      placeholder: e.g. project-name / api / frontend
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: A clear and concise description of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the behavior.
+      placeholder: |
+        1. Go to '...'
+        2. Run '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime, browser, versions, deployment context, etc.
+      placeholder: |
+        - OS:
+        - Runtime / language version:
+        - Browser (if applicable):
+        - Package / commit version:
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Relevant logs, stack traces or screenshots (redact secrets).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate
+          required: true
+        - label: This report does not contain secrets or private customer data
+          required: true
