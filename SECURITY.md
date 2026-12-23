@@ -6,12 +6,13 @@ This is the default policy for repositories under [cybercodelabs](https://github
 
 ## Supported Versions
 
-Security updates are typically applied to the **latest release** of each public repository unless a repository states otherwise.
+Security updates are typically applied to the **latest release** of each public repository, or to its default branch when it has no releases, unless a repository states otherwise.
 
-| Version        | Supported          |
-| -------------- | ------------------ |
-| Latest release | :white_check_mark: |
-| Older releases | :x:                |
+| Version                              | Supported          |
+| ------------------------------------ | ------------------ |
+| Latest release                       | :white_check_mark: |
+| Default branch (no releases yet)     | :white_check_mark: |
+| Older releases                       | :x:                |
 
 ## Reporting a Vulnerability
 

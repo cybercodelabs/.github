@@ -22,15 +22,9 @@
 </p>
 
 <p align="center">
-  <a href="https://cybercodelabs.com.pe/">
-    <img src="https://img.shields.io/badge/Website-cybercodelabs.com.pe-2563EB?style=flat-square" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/company/cybercodelabs">
-    <img src="https://img.shields.io/badge/LinkedIn-CyberCode%20Labs-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:contacto@cybercodelabs.com.pe">
-    <img src="https://img.shields.io/badge/Email-Contact%20Us-06B6D4?style=flat-square&logo=gmail&logoColor=white" alt="Contact by email" />
-  </a>
+  <a href="https://cybercodelabs.com.pe/"><img src="https://img.shields.io/badge/Website-cybercodelabs.com.pe-2563EB?style=flat-square" alt="Website" /></a>
+  <a href="https://www.linkedin.com/company/cybercodelabs"><img src="https://img.shields.io/badge/LinkedIn-CyberCode%20Labs-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contacto@cybercodelabs.com.pe"><img src="https://img.shields.io/badge/Email-Contact%20Us-06B6D4?style=flat-square&logo=gmail&logoColor=white" alt="Contact by email" /></a>
 </p>
 
 ---
@@ -80,17 +74,7 @@ Monitoring solutions for infrastructure, networks, servers and critical services
 
 <p align="center">
   <a href="https://github.com/orgs/cybercodelabs/repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fcybercodelabs&query=%24.public_repos&label=Public%20repositories&logo=github&color=2563EB&style=flat-square&cacheSeconds=3600" alt="Number of public repositories" /></a>
-  <a href="https://github.com/search?q=org%3Acybercodelabs+committer-date%3A%3E1970-01-01&type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dorg%3Acybercodelabs%2Bcommitter-date%3A%253E1970-01-01%26per_page%3D1&query=%24.total_count&label=Public%20commits&logo=git&logoColor=white&color=06B6D4&style=flat-square&cacheSeconds=3600" alt="Total commits in public repositories" /></a>
-</p>
-
-<p align="center">
-  <sub>
-    Public GitHub data only, served through Shields.io and cached, so values may lag.
-    <br />
-    Commits are the all-time total on the default branches of our public repositories, including merge commits and this profile repository.
-    <br />
-    These counts do not measure progress, productivity or completion.
-  </sub>
+  <a href="https://github.com/search?q=org%3Acybercodelabs+committer-date%3A%3E1970-01-01&type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dorg%3Acybercodelabs%2Bcommitter-date%3A%253E1970-01-01%26per_page%3D1&query=%24.total_count&label=Public%20commits%20%28all%20time%29&logo=git&logoColor=white&color=06B6D4&style=flat-square&cacheSeconds=3600" alt="All-time commits in public repositories" /></a>
 </p>
 
 ---

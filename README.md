@@ -30,12 +30,19 @@ Issue forms apply the labels `bug`, `enhancement`, `documentation` and `question
 
 The profile shows two [Shields.io](https://shields.io/) badges built from public GitHub data: no tokens, secrets or scheduled jobs.
 
-| Badge | Source |
-| ----- | ------ |
-| Public repositories | `public_repos` from the organization API |
-| Public commits | GitHub commit search: default branches of public repositories, forks excluded |
+| Badge | Definition | Source |
+| ----- | ---------- | ------ |
+| Public repositories | Public repositories owned by the organization, including `.github` | `public_repos` from the organization API |
+| Public commits (all time) | Commits on the default branches of public repositories, including merge commits and `.github`; forks excluded | GitHub commit search |
 
-Both are cached, and GitHub's anonymous rate limits can make a badge show `invalid` temporarily. Private activity is not collected.
+Limitations:
+
+- Values are cached by Shields.io and GitHub, so they are not real time.
+- GitHub's anonymous rate limits can make a badge show `invalid` temporarily.
+- Private activity is not collected.
+- These counts do not measure progress, productivity or completion.
+
+The profile has no activity chart: none of the free external services tested rendered reliable data for this organization (December 2026).
 
 ## Validation
 
