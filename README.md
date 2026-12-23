@@ -44,6 +44,18 @@ Limitations:
 
 The profile has no activity chart: none of the free external services tested rendered reliable data for this organization (December 2026).
 
+## Contact buttons
+
+The profile uses [Shields.io](https://shields.io/) badges. YouTube, Instagram, X and Facebook use the logos built into Shields.io. The other icons are MIT-licensed SVGs, recolored white and embedded in the badge URL:
+
+| Button | Icon source |
+| ------ | ----------- |
+| LinkedIn | [Bootstrap Icons 1.11.3](https://github.com/twbs/icons/blob/v1.11.3/icons/linkedin.svg) ([license](https://github.com/twbs/icons/blob/v1.11.3/LICENSE)) |
+| Website | [Octicons 19.15.0, globe](https://github.com/primer/octicons/blob/v19.15.0/icons/globe-16.svg) ([license](https://github.com/primer/octicons/blob/v19.15.0/LICENSE)) |
+| Email | [Octicons 19.15.0, mail](https://github.com/primer/octicons/blob/v19.15.0/icons/mail-16.svg) ([license](https://github.com/primer/octicons/blob/v19.15.0/LICENSE)) |
+
+Brand names and logos belong to their respective owners and are used only to link to official CyberCode Labs accounts.
+
 ## Validation
 
 Requires Python 3.13 and PyYAML.
