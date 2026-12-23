@@ -2,6 +2,8 @@
 
 CyberCode Labs takes the security of our software, infrastructure and community projects seriously.
 
+This is the default policy for repositories under [cybercodelabs](https://github.com/cybercodelabs). A repository with its own `SECURITY.md` overrides it.
+
 ## Supported Versions
 
 Security updates are typically applied to the **latest release** of each public repository unless a repository states otherwise.
@@ -13,21 +15,22 @@ Security updates are typically applied to the **latest release** of each public 
 
 ## Reporting a Vulnerability
 
-Please **do not** open a public GitHub issue for security vulnerabilities.
+Please **do not** report security vulnerabilities through public issues, pull requests or discussions.
 
-Report security concerns privately using one of these channels:
+Report privately using one of these channels:
 
-1. **Email:** [contacto@cybercodelabs.com.pe](mailto:contacto@cybercodelabs.com.pe)  
-   Prefer a subject line like: `[SECURITY] Short description`
-2. **GitHub Security Advisories** (when enabled on the repository): use **Security → Report a vulnerability**
+1. **GitHub private vulnerability reporting** (preferred): on the affected repository, use **Security → Report a vulnerability**, when the button is available.
+2. **Email:** [contacto@cybercodelabs.com.pe](mailto:contacto@cybercodelabs.com.pe) with the subject `[SECURITY] Short description`.
 
 ### What to include
 
 - Affected repository, component or service
 - Description of the issue and potential impact
-- Steps to reproduce (PoC if available)
+- Steps to reproduce (proof of concept if available)
 - Affected versions, commit SHA or deployment context
 - Your preferred contact method for follow-up
+
+Redact credentials and personal data. If you find an exposed secret, report where it is; do not use it or copy its value into the report.
 
 ### What to expect
 
@@ -36,13 +39,20 @@ Report security concerns privately using one of these channels:
 - Please give us reasonable time to investigate and patch before any public disclosure
 - Credit can be given to reporters who wish to be acknowledged (unless they prefer to remain anonymous)
 
+## Testing Guidelines
+
+- Test only with accounts, data and environments that you own or are authorized to use
+- Stop as soon as the issue is demonstrated, especially if you reach other people's data
+- Do not modify or delete data, degrade services or establish persistent access
+
 ## Scope
 
 In scope (examples):
 
 - Authentication or authorization flaws
 - Injection, XSS, SSRF, RCE and similar application vulnerabilities
-- Sensitive data exposure in public repositories or releases
+- Sensitive data or secrets exposed in public repositories or releases
+- Insecure GitHub Actions workflows or supply chain risks in our projects
 - Misconfigurations with clear security impact in our public projects
 
 Out of scope (examples):

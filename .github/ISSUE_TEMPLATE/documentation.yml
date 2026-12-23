@@ -1,0 +1,35 @@
+name: Documentation
+description: Report missing, outdated or unclear documentation
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Repository and page
+      description: Which repository, file or section is affected?
+      placeholder: e.g. project-name / README.md / Installation
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or incorrect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: This report does not contain secrets or private customer data
+          required: true

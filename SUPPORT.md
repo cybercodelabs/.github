@@ -4,13 +4,17 @@ Thanks for your interest in CyberCode Labs projects.
 
 ## How to get help
 
-| Need | Where to go |
-| ---- | ----------- |
-| Bug in a public repository | Open a **Bug report** issue in that repository |
-| Feature idea | Open a **Feature request** issue (or Discussion, if enabled) |
-| General questions about a project | Discussions (if enabled) or an issue with clear context |
-| Security vulnerability | See [SECURITY.md](./SECURITY.md) — do **not** open a public issue |
-| Business / commercial inquiries | Email or website contact below |
+Open issues in the repository of the project concerned, not in `.github`.
+
+| Need | Channel |
+| ---- | ------- |
+| Bug in a project | **Bug report** issue |
+| Feature idea | **Feature request** issue (or Discussions, if enabled) |
+| Documentation problem | **Documentation** issue |
+| Question about a project | Discussions (if enabled) or a **Question** issue |
+| Security vulnerability | [Security Policy](https://github.com/cybercodelabs/.github/blob/main/SECURITY.md) — do **not** open a public issue |
+| Code of Conduct concern | [contacto@cybercodelabs.com.pe](mailto:contacto@cybercodelabs.com.pe) |
+| Commercial support, consulting or custom development | Email or website |
 
 ## Contact
 
@@ -24,10 +28,11 @@ Thanks for your interest in CyberCode Labs projects.
 1. Search existing issues and discussions to avoid duplicates
 2. Confirm you are on the latest relevant version or commit
 3. Include enough context: environment, steps, expected vs actual behavior, logs or screenshots when useful
+4. Remove secrets and personal or client data
 
 ## Response expectations
 
-Public community support is provided on a **best-effort** basis. Commercial support, consulting and custom development are handled through direct contact with CyberCode Labs.
+Public community support is provided on a **best-effort** basis, without a guaranteed response time. Security reports follow the timeline in the Security Policy. Commercial support is arranged through direct contact with CyberCode Labs.
 
 ---
 

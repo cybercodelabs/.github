@@ -1,10 +1,10 @@
 # Contributing to CyberCode Labs
 
-Thank you for your interest in contributing. These guidelines apply by default to public repositories under [cybercodelabs](https://github.com/cybercodelabs). A repository may override them with its own `CONTRIBUTING.md`.
+Thank you for your interest in contributing. These guidelines apply by default to repositories under [cybercodelabs](https://github.com/cybercodelabs). A repository may override them with its own `CONTRIBUTING.md`.
 
 ## Code of Conduct
 
-Participation is governed by our [Code of Conduct](./CODE_OF_CONDUCT.md). By contributing, you agree to follow it.
+Participation is governed by our [Code of Conduct](https://github.com/cybercodelabs/.github/blob/main/CODE_OF_CONDUCT.md). By contributing, you agree to follow it.
 
 ## How you can contribute
 
@@ -15,59 +15,81 @@ Participation is governed by our [Code of Conduct](./CODE_OF_CONDUCT.md). By con
 
 For larger changes, open an issue first so we can align on scope and approach.
 
-## Getting started
+## Workflow
 
 1. Fork the repository (or work on a branch if you have write access)
 2. Create a branch from the default branch (`main` unless stated otherwise)
 3. Make focused changes with a clear purpose
-4. Test your changes locally when applicable
+4. Test your changes and update the documentation
 5. Open a pull request using the PR template
+6. Address review feedback before merging; do not push directly to the default branch
 
-## Branch naming (suggested)
+## Branch naming
 
 - `fix/<short-description>`
 - `feat/<short-description>`
 - `docs/<short-description>`
 - `chore/<short-description>`
 
-## Commit messages (suggested)
+## Commit messages
 
-Prefer concise, imperative messages:
+Follow [Conventional Commits](https://www.conventionalcommits.org/) with concise, imperative messages:
 
 - `fix: correct null check in auth middleware`
 - `feat: add health endpoint`
 - `docs: clarify setup steps`
 
+Mark breaking changes with `!` (for example `feat!: remove legacy endpoint`) and explain the migration.
+
 ## Pull requests
 
-- Keep PRs small and reviewable when possible
+- Keep PRs small and reviewable
 - Describe **what** changed and **why**
 - Link related issues
+- Obtain at least one review from a maintainer or code owner, when one other than the author is available
+- Ensure automated checks pass
 - Do not include secrets, credentials, client data or private infrastructure details
-- Update docs when behavior or setup changes
-- Ensure CI passes when the repository has workflows configured
+
+## Engineering standards
+
+A repository's own standards take precedence. Otherwise:
+
+### Code quality
+
+- Use clear naming and a readable structure
+- Follow the formatter and linter configured in the project
+- Add or update tests for behavior changes; bug fixes should include a regression test when practical
+- Handle errors explicitly and log without sensitive data
+- Document non-obvious decisions and configuration
+
+### Security
+
+- Never commit secrets; load them from the environment or a secret store
+- Validate external input and use parameterized queries
+- Enforce authentication and authorization on the server side
+- Apply least privilege to users, services and tokens
+- Add dependencies only when needed, commit lock files and review known vulnerabilities
+
+### Automation
+
+- Declare the minimum `permissions` in every GitHub Actions workflow
+- Pin third-party actions to a full commit SHA
+- Do not expose secrets to workflows triggered by untrusted code
+
+### Releases
+
+- Prefer [Semantic Versioning](https://semver.org/)
+- Publish release notes that highlight breaking and security-related changes
 
 ## Issues
 
-Use the provided issue templates:
+Use the provided issue templates: **Bug report**, **Feature request**, **Documentation** or **Question**.
 
-- **Bug report** — unexpected behavior
-- **Feature request** — proposed improvement
-
-Security issues must follow [SECURITY.md](./SECURITY.md).
-
-## Development standards
-
-When a repository does not define its own standards, prefer:
-
-- Clear naming and readable structure
-- Minimal, intentional dependencies
-- Secure defaults (no hardcoded secrets, least privilege)
-- Documentation for non-obvious decisions
+Security issues must follow the [Security Policy](https://github.com/cybercodelabs/.github/blob/main/SECURITY.md).
 
 ## Questions
 
-- Project support: see [SUPPORT.md](./SUPPORT.md)
+- Project support: see [Support](https://github.com/cybercodelabs/.github/blob/main/SUPPORT.md)
 - General contact: [contacto@cybercodelabs.com.pe](mailto:contacto@cybercodelabs.com.pe)
 
 ---

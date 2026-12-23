@@ -1,0 +1,6 @@
+{
+  "name": "CyberCode Labs Dependency Review",
+  "description": "Block pull requests that add dependencies with high-severity vulnerabilities.",
+  "iconName": "octicon shield-check",
+  "categories": ["Security"]
+}

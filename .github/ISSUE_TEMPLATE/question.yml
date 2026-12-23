@@ -1,0 +1,44 @@
+name: Question
+description: Ask about the use or behavior of a CyberCode Labs project
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not ask about security vulnerabilities here. Follow the
+        [Security Policy](https://github.com/cybercodelabs/.github/blob/main/SECURITY.md) instead.
+
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / area
+      placeholder: e.g. project-name / deployment
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to achieve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: What have you tried?
+      description: Steps, documentation consulted, versions or logs (redact secrets).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched the documentation and existing issues
+          required: true
+        - label: This question does not contain secrets or private customer data
+          required: true

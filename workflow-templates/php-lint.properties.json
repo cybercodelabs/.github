@@ -1,0 +1,7 @@
+{
+  "name": "CyberCode Labs PHP Lint",
+  "description": "Syntax check for PHP projects with read-only permissions.",
+  "iconName": "octicon code",
+  "categories": ["PHP"],
+  "filePatterns": [".*\\.php$"]
+}
