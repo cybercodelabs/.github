@@ -25,17 +25,11 @@
 
 ## About CyberCode Labs
 
-**CyberCode Labs** is a technology company focused on designing, developing and implementing modern digital solutions for real-world business and operational needs.
-
-We combine **software engineering, automation, infrastructure, networking and cybersecurity** to build secure, efficient and scalable solutions. Our approach covers the complete technology lifecycle — from analysis and architecture to development, integration, deployment, monitoring and continuous improvement.
+**CyberCode Labs** is a technology company focused on designing, developing and implementing modern digital solutions for real-world business and operational needs. Our work covers the complete technology lifecycle — from analysis and architecture to development, integration, deployment, monitoring and continuous improvement.
 
 ---
 
 ## Technology & Engineering
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### 💻 Software Development
 Modern, secure and scalable applications designed around real business requirements.
@@ -46,11 +40,8 @@ Process automation, APIs and system integrations that connect platforms and redu
 ### 🔐 Cybersecurity
 Security-oriented solutions and best practices for applications, systems, networks and infrastructure.
 
-</td>
-<td width="50%" valign="top">
-
 ### 🌐 Networks & Telecommunications
-Networking, connectivity, telecommunications infrastructure and monitoring solutions.
+Networking, connectivity and telecommunications infrastructure.
 
 ### ☁️ Cloud & Infrastructure
 Linux servers, containers, cloud services and infrastructure for modern applications.
@@ -58,24 +49,11 @@ Linux servers, containers, cloud services and infrastructure for modern applicat
 ### 📊 Monitoring & Observability
 Monitoring solutions for infrastructure, networks, servers and critical services.
 
-</td>
-</tr>
-</table>
-
----
-
-## Public GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/orgs/cybercodelabs/repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fcybercodelabs&query=%24.public_repos&label=Public%20repositories&logo=github&color=2563EB&style=for-the-badge&cacheSeconds=3600" alt="Number of public repositories" /></a>
-  <a href="https://github.com/search?q=org%3Acybercodelabs+committer-date%3A%3E1970-01-01&type=commits"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dorg%3Acybercodelabs%2Bcommitter-date%3A%253E1970-01-01%26per_page%3D1&query=%24.total_count&label=Public%20commits%20%28all%20time%29&logo=git&logoColor=white&color=0E7490&style=for-the-badge&cacheSeconds=3600" alt="All-time commits in public repositories" /></a>
-</p>
-
 ---
 
 ## Engineering Approach
 
-We approach projects from an engineering perspective, selecting architecture and tooling according to security, maintainability, interoperability and operational requirements.
+We select architecture and tooling according to the security, maintainability, interoperability and operational requirements of each project.
 
 - **Analysis first:** understand business and operational constraints before choosing tools.
 - **Secure by design:** apply secure defaults, least privilege and resilient operations.
@@ -102,7 +80,18 @@ We approach projects from an engineering perspective, selecting architecture and
 ---
 
 <p align="center">
-  <strong>CyberCode Labs</strong>
-  <br />
   <sub>Technology that powers the digital future.</sub>
+</p>
+
+<!--
+  Profile view counters. Each provider keeps its own history.
+  Visible: hits.sh.
+  Backup: Komarev in pixel mode, which records loads and draws an empty 1x1 image.
+  To show the backup: delete the hits.sh line, then in the Komarev line replace
+  style=pixel with style=flat-square&label=Profile+views&color=2563EB
+  and set alt="Profile views". Details: "Profile views" in the root README.
+-->
+<p align="center">
+  <a href="https://hits.sh/github.com/cybercodelabs/"><img src="https://hits.sh/github.com/cybercodelabs.svg?style=flat-square&label=Profile%20views&color=2563EB" alt="Profile views" /></a>
+  <img src="https://komarev.com/ghpvc/?username=cybercodelabs&style=pixel" alt="" />
 </p>

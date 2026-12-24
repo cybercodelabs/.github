@@ -1,69 +1,50 @@
 # CyberCode Labs — `.github`
 
-Institutional repository of [CyberCode Labs](https://github.com/cybercodelabs). It contains the public organization profile and the default engineering, security and collaboration standards.
-
-The profile visitors see is [profile/README.md](profile/README.md).
+Institutional repository of [CyberCode Labs](https://github.com/cybercodelabs): the [public organization profile](profile/README.md) and the default engineering, security and collaboration standards.
 
 ## Contents
 
 | Path | Purpose | Applies to |
 | ---- | ------- | ---------- |
-| [profile/](profile/README.md) | Organization profile | Organization page |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Engineering and collaboration standards | Default for all repositories |
-| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community behavior | Default for all repositories |
-| [SECURITY.md](SECURITY.md) | Vulnerability reporting policy | Default for all repositories |
-| [SUPPORT.md](SUPPORT.md) | Support channels | Default for all repositories |
-| [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) | Pull request checklist | Default for all repositories |
-| [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE) | Issue forms | Default for all repositories |
+| [profile/](profile/README.md), [assets/](assets) | Organization profile and branding | Organization page |
+| [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md) | Policies | Default for all repositories |
+| [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md), [.github/ISSUE_TEMPLATE/](.github/ISSUE_TEMPLATE) | Pull request and issue templates | Default for all repositories |
 | [.github/VULNERABILITY_REPORT.yml](.github/VULNERABILITY_REPORT.yml) | Private report form | Repositories with private vulnerability reporting enabled |
 | [workflow-templates/](workflow-templates) | Starter GitHub Actions workflows | Opt-in per repository |
-| [.github/CODEOWNERS](.github/CODEOWNERS) | Review ownership | This repository only |
-| [.github/workflows/](.github/workflows) | Repository validation | This repository only |
-| [assets/](assets) | Branding | Organization page |
-| [scripts/](scripts) | Repository validation script | This repository only |
+| [.github/CODEOWNERS](.github/CODEOWNERS), [.github/workflows/](.github/workflows), [scripts/](scripts) | Review ownership and validation | This repository only |
 
-A repository that defines its own file overrides the default. If it has any content in its own `.github/ISSUE_TEMPLATE/`, none of the default issue forms are used.
-
-Issue forms apply the labels `bug`, `enhancement`, `documentation` and `question`; each target repository needs them.
-
-## Profile statistics
-
-The profile shows two [Shields.io](https://shields.io/) badges built from public GitHub data: no tokens, secrets or scheduled jobs.
-
-| Badge | Definition | Source |
-| ----- | ---------- | ------ |
-| Public repositories | Public repositories owned by the organization, including `.github` | `public_repos` from the organization API |
-| Public commits (all time) | Commits on the default branches of public repositories, including merge commits and `.github`; forks excluded | GitHub commit search |
-
-Limitations:
-
-- Values are cached by Shields.io and GitHub, so they are not real time.
-- GitHub's anonymous rate limits can make a badge show `invalid` temporarily.
-- Private activity is not collected.
-- These counts do not measure progress, productivity or completion.
-
-The profile has no activity chart: none of the free external services tested rendered reliable data for this organization (December 2026).
-
-## Contact buttons
-
-The profile uses [Shields.io](https://shields.io/) badges. YouTube, Instagram, X and Facebook use the logos built into Shields.io. The other icons are MIT-licensed SVGs, recolored white and embedded in the badge URL:
-
-| Button | Icon source |
-| ------ | ----------- |
-| LinkedIn | [Bootstrap Icons 1.11.3](https://github.com/twbs/icons/blob/v1.11.3/icons/linkedin.svg) ([license](https://github.com/twbs/icons/blob/v1.11.3/LICENSE)) |
-| Website | [Octicons 19.15.0, globe](https://github.com/primer/octicons/blob/v19.15.0/icons/globe-16.svg) ([license](https://github.com/primer/octicons/blob/v19.15.0/LICENSE)) |
-| Email | [Octicons 19.15.0, mail](https://github.com/primer/octicons/blob/v19.15.0/icons/mail-16.svg) ([license](https://github.com/primer/octicons/blob/v19.15.0/LICENSE)) |
-
-Brand names and logos belong to their respective owners and are used only to link to official CyberCode Labs accounts.
+A repository's own file overrides the default. Any content in its own `.github/ISSUE_TEMPLATE/` disables all default issue forms. The forms apply the labels `bug`, `enhancement`, `documentation` and `question`, which each repository needs.
 
 ## Validation
 
-Requires Python 3.13 and PyYAML.
+Requires Python 3.13.
 
 ```bash
 python -m pip install pyyaml==6.0.3
 python scripts/validate.py
 ```
+
+## Profile views
+
+Two third-party services count loads of images at the bottom of the profile:
+
+| Service | Identifier | Role |
+| ------- | ---------- | ---- |
+| [hits.sh](https://hits.sh/) | `github.com/cybercodelabs` | Visible badge ([statistics](https://hits.sh/github.com/cybercodelabs/)) |
+| [Komarev](https://github.com/antonkomarev/github-profile-views-counter) | `cybercodelabs` | Invisible backup (`style=pixel`) ([current total](https://komarev.com/ghpvc/?username=cybercodelabs)) |
+
+The histories are independent, so the totals differ. Both include reloads and automated requests; neither measures unique visitors or is exact analytics.
+
+GitHub loads these images through its image proxy. A visit is not guaranteed to increase either counter, and either service may be unavailable. Komarev only records requests from that proxy, so opening the current total link does not add to it.
+
+To switch providers, edit [profile/README.md](profile/README.md):
+
+- **hits.sh fails:** delete its badge. In the Komarev URL, replace `style=pixel` with `style=flat-square&label=Profile+views&color=2563EB`, and set `alt="Profile views"`.
+- **Komarev fails:** delete its image.
+
+## License and third-party notices
+
+This repository does not currently include a license for CyberCode Labs' own content or visual identity. Third-party components keep their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Nothing here sets the license of other repositories in the organization.
 
 ## Maintainer
 
